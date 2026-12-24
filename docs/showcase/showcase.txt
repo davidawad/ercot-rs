@@ -1,0 +1,11 @@
+ERCOT generation by fuel, 2026-11-17 00:05:00 -06:00
+fuel                       MW  capacity MW
+Coal and Lignite         6484        13984
+Hydro                     109          746
+Natural Gas             37412        46858
+Nuclear                  3011         6657
+Other                       0            0
+Power Storage            -849        24878
+Solar                       0        39789
+Wind                     8536        42407
+net total               54703

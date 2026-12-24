@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="716" height="372" font-family="Menlo, Monaco, Courier New, monospace" font-size="18">
+<rect width="716" height="372" rx="12" fill="#1e2127"/>
+<circle cx="28" cy="26" r="7" fill="#ff5f56"/><circle cx="52" cy="26" r="7" fill="#ffbd2e"/><circle cx="76" cy="26" r="7" fill="#27c93f"/>
+<text x="28" y="66" fill="#7f848e" xml:space="preserve">$ cargo run -q --example showcase</text>
+<text x="28" y="92" fill="#d7dae0" xml:space="preserve">ERCOT generation by fuel, 2026-11-17 00:05:00 -06:00</text>
+<text x="28" y="118" fill="#d7dae0" xml:space="preserve">fuel                       MW  capacity MW</text>
+<text x="28" y="144" fill="#d7dae0" xml:space="preserve">Coal and Lignite         6484        13984</text>
+<text x="28" y="170" fill="#d7dae0" xml:space="preserve">Hydro                     109          746</text>
+<text x="28" y="196" fill="#d7dae0" xml:space="preserve">Natural Gas             37412        46858</text>
+<text x="28" y="222" fill="#d7dae0" xml:space="preserve">Nuclear                  3011         6657</text>
+<text x="28" y="248" fill="#d7dae0" xml:space="preserve">Other                       0            0</text>
+<text x="28" y="274" fill="#d7dae0" xml:space="preserve">Power Storage            -849        24878</text>
+<text x="28" y="300" fill="#d7dae0" xml:space="preserve">Solar                       0        39789</text>
+<text x="28" y="326" fill="#d7dae0" xml:space="preserve">Wind                     8536        42407</text>
+<text x="28" y="352" fill="#d7dae0" xml:space="preserve">net total               54703</text>
+</svg>

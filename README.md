@@ -1,5 +1,11 @@
 # ercot-rs
 
+Read Texas power prices, load and generation from ERCOT as typed Rust records.
+
+![Generation by fuel from an invented dashboard response](docs/showcase/showcase.png)
+
+*Real output on invented sample data; more in [docs/showcase.md](docs/showcase.md).*
+
 Async Rust client for the [ERCOT Public API](https://apiexplorer.ercot.com) (`api.ercot.com/api/public-reports`).
 
 - Handles ERCOT's Azure B2C login for you: password grant, `id_token` cached for its hour, refreshed ahead of expiry with the refresh token (falls back to a fresh login), and re-acquired once after an HTTP 401.
@@ -145,6 +151,10 @@ method passed.
 ## License
 
 GPL-3.0-or-later.
+
+## Related crates
+
+No crate on crates.io covers ERCOT. Checked on crates.io 2026-12-24.
 
 ## Terms, attribution and notices
 
